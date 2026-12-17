@@ -1,0 +1,60 @@
+.. Recovered from the archived Unicon Programming book (front page);
+.. the original preamble.txt was not archived.
+
+Author
+    Brian Tiffin
+
+Date
+    Oct 25, 2019. Started 2016-07-29
+
+Status
+    Work in progress, 0.6.148
+
+Unicon
+    The Unified extended dialect of Icon. A very high level programming
+    language.
+
+Abstract
+    Unicon Programming is meant to augment the other documentation
+    available for the Unicon programming language. It will focus on code
+    examples, with downloadable source listings, and try to fill in
+    details that other Unicon project documents have not yet completely
+    covered.
+
+Acknowledgement
+    With many thanks to the Unicon development team, and the Icon project.
+
+Copyright and License
+    Copyright © 2016-2019 Brian Tiffin
+
+    This file is part of the Unicon Programming document.
+
+    This documentation is free; you can redistribute and/or modify it
+    under the terms of the GNU General Public License as published by the
+    Free Software Foundation; either version 3 of the License, or (at your
+    option) any later version.
+
+    This documentation is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+    Lesser General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with this document. If not, see <http://www.gnu.org/licenses/>.
+
+    While this work is covered under the GNU GPL, the included code
+    listings often come with explicit copyright and licensing notices.
+    When extracted from this documentation, any explicit notices take
+    precedent.
+
+    Unicon artwork, Nico the Unicorn, by Serendel Macphereson.
+
+Feedback
+    Correction requests and other feedback can be posted to the Unicon
+    discussion forums at https://sourceforge.net/p/unicon/discussion.
+
+.. only:: html
+
+    .. rst-class:: rightalign
+
+        PDF available at `UniconProgramming.pdf <./UniconProgramming.pdf>`_

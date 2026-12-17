@@ -1,0 +1,17 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August, 2016
+# Modified: 2016-10-03/22:50-0400
+##+
+#
+# Runtime error conversion to failure with &error
+#
+procedure main()
+    &error := 2
+    every i := 1 to 3 do {
+        write("attempt: ", i, " &error is ", &error)
+        a := "1" + []
+    }
+end

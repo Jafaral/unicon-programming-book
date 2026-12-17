@@ -1,0 +1,15 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-12/02:25-0400
+##+
+#
+# paramnames.icn, parameter names from co-expression stack
+#
+link ximage
+procedure main(arglist)
+    ce := create 1 to 3
+    write(ximage(paramnames(ce)))
+end

@@ -1,0 +1,13 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November 2016
+# Modified: 2016-11-25/20:18-0500
+##+
+#
+# InPort.icn, read a value from an MS-DOS port
+#
+procedure main()
+    write(InPort(1))
+end

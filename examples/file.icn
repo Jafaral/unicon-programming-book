@@ -1,0 +1,13 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August 2016
+# Modified: 2016-10-03/22:53-0400
+##+
+#
+# &file, Current source file
+#
+procedure main()
+    write(&file)
+end

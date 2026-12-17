@@ -1,0 +1,33 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September 2016
+# Modified: 2016-10-03/22:55-0400
+##+
+#
+# initially.icn, demonstrate class initialization control
+#
+$define space ' '
+class person(first, last, middle)
+    method show()
+        writes(first)
+        if \middle then writes(space, middle)
+        write(space, last)
+    end
+
+    initially
+        /first := "Jane"
+        /last := "Doe"
+end
+
+procedure main()
+    c := person("Clinton", "Jeffery", "L.")
+    c.show()
+
+    c := person()
+    c.show()
+
+    c := person("John")
+    c.show()
+end

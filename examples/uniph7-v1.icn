@@ -1,0 +1,22 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November, 2016
+# Modified: 2016-12-02/20:35-0500
+##+
+#
+# uniph7-v1.icn, trial run for PH7 integration
+#
+# tectonics:
+#    gcc -o uniph7-v1.so -shared -fpic uniph7-v1.c ph7.c
+#
+procedure main()
+    ph7 := loadfunc("./uniph7-v1.so", "uniph7")
+    phpProg := "<?php _
+        echo PHP_EOL.'Welcome, '.get_current_user().PHP_EOL;_
+        echo 'System time is: '.date('Y-m-d H:i:s').PHP_EOL;_
+        echo 'Running: '.substr(php_uname(),0,54).'...'.PHP_EOL;_
+    ?>"
+    ph7(phpProg)
+end

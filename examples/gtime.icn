@@ -1,0 +1,20 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September 2016
+# Modified: 2016-10-03/22:54-0400
+##+
+#
+# gtime.icn, Demonstrate the gtime function
+#
+procedure main()
+    # convert epoch start to a formatted time
+    write(gtime(0))
+
+    # convert time of run to formatted time
+    write(gtime(&now), " Greenwich Mean Time")
+
+    # two days in the future (relative to time of run)
+    write(gtime(&now + 48 * 60 * 60))
+end

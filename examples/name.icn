@@ -1,0 +1,21 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-09/21:39-0400
+##+
+#
+# filename.icn, purpose
+#
+procedure main()
+    a := 1
+    write(name(a), " is ", a)
+
+    L := [[1], ["abc"]]
+    write(name(L[2]))
+
+    # a dereferenced value will cause a runtime error
+    write(name(.a))
+end
+

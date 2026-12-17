@@ -1,0 +1,18 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November 2016
+# Modified: 2016-11-10/18:16-0500
+##+
+#
+# parent.icn, co-expression of parent
+#
+# unicon load-child.icn to get a loadable file first
+#
+procedure main()
+    write("Loading ./load-child from ", image(&current))
+    lp := load("load-child")
+    @lp
+end
+

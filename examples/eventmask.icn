@@ -1,0 +1,15 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November 2016
+# Modified: 2016-11-10/18:32-0500
+##+
+#
+# eventmask.icn, display default execution monitor eventmask
+#
+procedure main()
+    write("in main with eventmask ", image(eventmask(&current)))
+    coex := create(write(image(eventmask(&current))))
+    @coex
+end

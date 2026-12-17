@@ -1,0 +1,15 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-12/04:29-0400
+##+
+#
+# read.icn, read a record
+#
+procedure main()
+    f := open(&file, "r") | stop("cannot open ", &file, " for read")
+    while write(read(f))
+    close(f)
+end

@@ -1,0 +1,17 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-08/12:05-0400
+##+
+#
+# istate.icn, report selected vm interpreter state information
+#
+procedure main()
+    every attr := "count" | "ilevel" | "ipc" | "ipc_offset" |
+                  "sp" | "efp" | "gfp" do {
+        write("attribute ", attr, " = ", istate(&main, attr))
+    }
+end
+

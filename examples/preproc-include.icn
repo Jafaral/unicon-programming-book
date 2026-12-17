@@ -1,0 +1,11 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August 2016
+# Modified: 2016-10-03/23:14-0400
+##+
+#
+# preproc-include, demonstrate $include preprocessor directive
+#
+$include "preproc-define.icn"

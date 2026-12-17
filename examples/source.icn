@@ -1,0 +1,14 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August 2016
+# Modified: 2016-10-03/23:19-0400
+##+
+#
+# &source, Source co-expression
+#
+procedure main()
+    coex := create(if &source === &main then write("&source is &main"))
+    @coex
+end

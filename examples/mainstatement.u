@@ -1,0 +1,28 @@
+version	U12.1.00
+uid	mainstatement.u1-1572024248-0
+impl	local
+link	onestatement.u
+global	1
+	0,000005,main,0
+
+proc main
+	local	0,000000,mainstatement
+	declend
+	filen	mainstatement.icn
+	line	16
+	colm	12
+	synt	any
+	mark	L1
+	var	0
+	line	17
+	colm	18
+	synt	any
+	invoke	0
+	unmark
+lab L1
+	pnull
+	line	18
+	colm	1
+	synt	any
+	pfail
+	end

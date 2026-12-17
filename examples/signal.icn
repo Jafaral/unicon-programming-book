@@ -1,0 +1,13 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-13/16:39-0400
+##+
+#
+# signal.icn, send threading signals
+#
+procedure main()
+
+end

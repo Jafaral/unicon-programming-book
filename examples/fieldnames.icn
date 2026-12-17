@@ -1,0 +1,18 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September 2016
+# Modified: 2016-10-03/22:52-0400
+##+
+#
+# fieldnames.icn, demonstrate reflective fieldnames function
+#
+
+record sample(a,b,c,thing, other)
+
+procedure main()
+    R := sample(1,2,3,"xyz", [1,2,3])
+    every write(fieldnames(R))
+end
+

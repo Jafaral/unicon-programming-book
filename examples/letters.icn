@@ -1,0 +1,14 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August 2016
+# Modified: 2016-10-03/22:56-0400
+##+
+#
+# &letters keyword, upper and lower case letters Cset
+#
+procedure main()
+    write("Size of &letters: ", *&letters)
+    write(&letters)
+end

@@ -1,0 +1,18 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September, 2016
+# Modified: 2016-10-03/22:50-0400
+##+
+#
+# dtor.icn, demonstrate degrees to radians
+#
+link numbers
+
+# uses decipos from numbers, align decimal within field
+procedure main()
+    write("Degrees Radians")
+    every r := 0.0 to 360.0 by 45.0 do
+        write(decipos(r, 4, 8), decipos(dtor(r), 2, 20))
+end

@@ -1,0 +1,25 @@
+# Files rebuilt from the archived HTML pages (chapter, path).
+# A header comment marks the ones whose original header was not archived.
+functions examples/Bal.icn
+functions examples/Pos.icn
+functions examples/Tab.icn
+functions examples/any.icn
+reserved examples/break.icn
+reserved examples/fail.icn
+License gpl-3.0.txt
+database examples/table-db.icn
+database examples/dbm.icn
+database examples/odbc.icn
+database examples/odbc.ini
+monitoring examples/1to4.icn
+monitoring examples/monitor.icn
+monitoring examples/monitor-names.icn
+patterns examples/hello-regex.icn
+tools examples/compiletime-error.icn
+tools examples/runtime-error.icn
+tools examples/runtime-error-ucode.u
+programs programs/soldout.c
+programs programs/uniunql-v1.c
+programs programs/unqlite_doc_intro.c (reversed from the diff shown on the page)
+operators includes/precedence.inc
+index preamble.txt

@@ -1,0 +1,17 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November 2016
+# Modified: 2016-11-08/12:45-0500
+##+
+#
+# WinSelectDialog.icn, a Windows native choice selection dialog
+#
+# Deprecated in favour of the cross-platform Unicon GUI classes
+#
+procedure main()
+    w := open("WinSelectDialog", "g", "size=400,300")
+    choice := WinSelectDialog(w, "choices", "Choice A", "Choice B")
+    close(w)
+end

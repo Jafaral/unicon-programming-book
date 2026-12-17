@@ -1,0 +1,27 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-08/06:50-0400
+##+
+#
+# insert.icn, demonstrate element insert function
+#
+link fullimag
+procedure main()
+    L := list()
+    S := set()
+    T := table()
+    k := 1
+    v := 2
+   
+    insert(L, k, v, 3, 4)
+    insert(S, k, v, 3, 4)
+    insert(T, k, v, 3, 4)
+
+    write(fullimage(L))
+    write(fullimage(S))
+    write(fullimage(T))
+end
+

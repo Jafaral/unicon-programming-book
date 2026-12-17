@@ -1,0 +1,24 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November 2016
+# Modified: 2016-11-10/22:38-0500
+##+
+#
+# GotoXY.icn, set graphic text cursor to x,y
+#
+procedure main()
+    w := open("GotoXY", "g", "size=130,60", "canvas=hidden")
+    text := "Initial message"
+    write(w, text)
+
+    text := "Placed message"
+    GotoXY(w, 10,40)
+    Fg(w, "purple")
+    write(w, text)
+
+    WSync(w)
+    WriteImage(w, "../images/GotoXY.png")
+    close(w)
+end

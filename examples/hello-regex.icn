@@ -1,0 +1,11 @@
+##-
+# Recovered from the archived Unicon Programming book;
+# the original header block was not archived.
+##+
+#
+# hello-regex
+#
+procedure main()
+    L := ["Hello?", "Hello, world", "helloworld", "Hello World!", "World"]
+    every write(!L ?? <[hH]ello","?[ \t]*[wW]orld"!"?>)
+end

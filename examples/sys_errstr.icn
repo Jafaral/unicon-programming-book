@@ -1,0 +1,16 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-14/00:13-0400
+##+
+#
+# sys_errstr.icn, get string from system error code
+#
+procedure main()
+    write(sys_errstr(1))
+    write(sys_errstr(2))
+    # errno will be 0, which is Success
+    write(sys_errstr(&errno))
+end

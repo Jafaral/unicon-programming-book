@@ -1,0 +1,21 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November 2016
+# Modified: 2016-11-25/23:15-0500
+##+
+#
+# FreeSpace.icn, an MS-DOS specific free a memory region
+#
+# This sample is UNTESTED, which means it counts as broken.
+#
+procedure main()
+    s := "Hello, distant past"
+    mem := GetSpace(*s)
+    Poke(mem, s)
+    from := Peek(mem, *s)
+    write(image(from))
+    # free the memory region
+    FreeSpace(mem)
+end

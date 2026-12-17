@@ -1,0 +1,14 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August, 2016
+# Modified: 2016-10-03/22:51-0400
+##+
+#
+# &errout, the standard error stream
+#
+procedure main()
+    write(type(&errout))
+    write(image(&errout))
+end

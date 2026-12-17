@@ -1,0 +1,14 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November, 2016
+# Modified: 2016-11-28/03:51-0500
+##+
+#
+# Rem.icn, SNOBOL pattern, return characters from current to end
+#
+procedure main()
+    "string" ?? Tab(4) || Rem() => result || .> curs
+     write(image(result), " ", curs)
+end

@@ -1,0 +1,17 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-12-25/22:25-0500
+##+
+#
+# getgr.icn, display the group file information
+#
+link fullimag, ximage
+
+procedure main()
+    limiter := 0
+    #write(ximage(getgr("nobody")))
+    while (limiter +:= 1) <= 10 & write(fullimage(getgr()))
+end

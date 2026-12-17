@@ -1,0 +1,21 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-27/11:03-0400
+##+
+#
+# WinButton.icn, install a pushbutton, with label, on window
+# only works on supported systems
+#
+link enqueue, evmux
+procedure main()
+    window := open("WinButton", "g", "size=90,60", "canvas=hidden")
+    WinButton(window, "Button", 5,5, 30,15)
+    Enqueue(window, &lpress, 11, 14, "", 2)
+    e := Event(w, 1)
+    write("event at mouse position (", &x, ",", &y, ")")
+    close(window)
+end
+

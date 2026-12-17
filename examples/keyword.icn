@@ -1,0 +1,17 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-08/12:26-0400
+##+
+#
+# keyword.icn, retrieve value(s) of keywords from co-expressions
+#
+procedure main()
+    ce1 := create |write(keyword("&line", &current, 0))
+    @ce1
+    write(&line)
+    @ce1
+end
+

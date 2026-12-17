@@ -1,0 +1,16 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-14/15:16-0400
+##+
+#
+# where.icn, demonstrate file offset reporting
+#
+procedure main()
+    f := open("newfile.txt", "r")
+    read(f)
+    write(where(f))
+    close(f)
+end

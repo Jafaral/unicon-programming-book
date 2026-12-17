@@ -1,0 +1,18 @@
+##-
+# Recovered from the archived Unicon Programming book;
+# the original header block was not archived.
+##+
+#
+# dbm, database sample
+#
+procedure main()
+    db := open("dbm.dat", "d")
+    db["key"] := "valuable data"
+    db["alternate"] := "more Unicon treasure"
+    close(db)
+
+    dbf := open("dbm.dat", "dr")
+    write(dbf["key"])
+    write(dbf["alternate"])
+    close(dbf)
+end

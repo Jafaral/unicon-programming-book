@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!--
+ From Programming with Unicon
+ Copyright (C) 1999-2015 Clinton Jeffery, Shamim Mohamed,
+     Jafar Al Gharaibeh, Ray Pereda, and Robert Parlett
++-->
+<!-- Simple Unicon CGI example form -->
+<HTML>
+<HEAD>
+<title>A Unicon HTML Form Example</title>
+    <style type="text/css">
+    body {
+        background-color: #f0f0f2;
+        margin: 12;
+        padding: 4;
+        font-family: "Open Sans", "Helvetica Neue", Helvetica,
+                      Arial, sans-serif;
+        
+    }
+    div {
+        width: 600px;
+        margin: 5em auto;
+        padding: 50px;
+        background-color: #fff;
+        border-radius: 1em;
+    }
+    a:link, a:visited {
+        color: #38488f;
+        text-decoration: none;
+    }
+    @media (max-width: 700px) {
+        body {
+            background-color: #fff;
+        }
+        div {
+            width: auto;
+            margin: 0 auto;
+            border-radius: 0;
+            padding: 1em;
+        }
+    }
+    </style>
+</HEAD>
+<BODY>
+<h1> A <tt>cgi.icn</tt> Demonstration</h1>
+<form method="GET" action="/cgi-bin/simple.cgi">
+    1. Name: <input type="text" name="name" size=25> <p>
+    2. Age: <input type="text" name="age" size=3> &nbsp;Years <p>
+    3. Quest:
+        <input type="checkbox" name="fame">Fame</input>
+        <input type="checkbox" name="fortune">Fortune</input>
+        <input type="checkbox" name="grail">Grail</input><p>
+    4. Favorite Color:
+        <select name="color">
+            <option>Red
+            <option>Green
+            <option>Blue
+            <option selected>Don't Know (Aaagh!)
+        </select><p>
+    Comments:<br>
+        <textarea rows=5 cols=60 name="comments"></textarea><p>
+        <input type="submit" value="Submit Data">
+        <input type="reset" value="Reset Form">
+</form>
+</BODY>
+</HTML>

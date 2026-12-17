@@ -1,0 +1,24 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-26/17:28-0400
+##+
+#
+# button-values.icn, display the left, middle and right mouse button
+#  event codes for press, release and drag
+#
+procedure main()
+    write("&lpress: ", &lpress)
+    write("&mpress: ", &mpress)
+    write("&rpress: ", &rpress)
+
+    write("&lrelease: ", &lrelease)
+    write("&mrelease: ", &mrelease)
+    write("&rrelease: ", &rrelease)
+
+    write("&ldrag: ", &ldrag)
+    write("&mdrag: ", &mdrag)
+    write("&rdrag: ", &rdrag)
+end

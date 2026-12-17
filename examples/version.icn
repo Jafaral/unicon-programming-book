@@ -1,0 +1,13 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August 2016
+# Modified: 2016-10-03/23:27-0400
+##+
+#
+# &version, Unicon version build information 
+#
+procedure main()
+    write(&version)
+end

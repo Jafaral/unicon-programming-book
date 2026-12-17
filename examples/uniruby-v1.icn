@@ -1,0 +1,19 @@
+##-
+# Dedicated to the public domain
+#
+# Date: September 2016
+# Modified: 2016-10-10/04:46-0400
+##+
+#
+# uniruby-v1.icn, integrate mruby in Unicon
+#
+# tectonics: gcc -o uniruby.so -shared -fpic uniruby-v1.c \
+#                /usr/lib/libmruby.a -lm
+procedure main()
+    uniruby := loadfunc("./uniruby.so", "uniruby")
+
+    code := "p 'Hello, world'"
+    write("Attempt: ", code)
+    result := uniruby(code)
+    write("Unicon result: ", result)
+end

@@ -1,0 +1,26 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-11-27/06:36-0500
+##+
+#
+# Numeric literals
+#
+procedure main()
+    write("Various forms of the ultimate answer")
+    write(42)
+    write(2r101010)
+    write(5r132)
+    write(16r2A)
+    write(16R2a)
+    write(36r16)
+
+    ## illegal radix   write(0r42)
+    ## illegal radix   write(1r42)
+
+    write("And now some larger values")
+    write(36r16K)
+    write(36r0to9andAtoZ)
+end

@@ -1,0 +1,21 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-12/04:17-0400
+##+
+#
+# push.icn, push elements to front of list
+#
+link lists
+procedure main()
+    L := [1,2,3]
+    L2 := push(L, 43, 42, 41)
+    write("last parameter is pushed last, head: ", L2[1])
+
+    every L3 := push(L2, 41 to 43) 
+    write("after 41 to 43 separate, head: ", L3[1])
+    write(limage(L3)) 
+end
+

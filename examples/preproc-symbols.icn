@@ -1,0 +1,14 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August 2016
+# Modified: 2016-10-03/23:15-0400
+##+
+#
+# preproc-symbols, demonstrate preprocessor substitution symbols
+#
+procedure main()
+    write(__DATE__)
+    write(__TIME__)
+end

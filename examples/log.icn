@@ -1,0 +1,15 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August, 2016
+# Modified: 2016-10-08/17:47-0400
+##+
+#
+# log.icn, return a logarithm in a given base, default natural logarithm
+#
+procedure main()
+    write("log(10) base &e default: ", log(10))
+    write("log(10, 10) ", log(10, 10))
+    write("log(100, 10) ", log(100, 10))
+end

@@ -1,0 +1,40 @@
+version	U12.1.00
+uid	runtime-error.u1-1480545330-0
+impl	local
+global	1
+	0,000005,main,0
+
+proc main
+	local	0,000000,a
+	con	0,010000,1,061
+	declend
+	filen	runtime-error.icn
+	line	11
+	colm	11
+	synt	any
+	mark	L1
+	pnull
+	var	0
+	pnull
+	str	0
+	pnull
+	line	12
+	colm	16
+	synt	any
+	llist	0
+	line	12
+	colm	14
+	synt	any
+	plus
+	line	12
+	colm	7
+	synt	any
+	asgn
+	unmark
+lab L1
+	pnull
+	line	13
+	colm	1
+	synt	any
+	pfail
+	end

@@ -1,0 +1,15 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-14/00:25-0400
+##+
+#
+# system.icn, execute an external program
+#
+procedure main()
+    r := system("ls -l nonexistent-file system.icn")
+    write(r)
+end
+

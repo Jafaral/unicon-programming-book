@@ -1,0 +1,13 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-27/10:55-0400
+##+
+#
+# resize.icn, display the code representing a resize event
+#
+procedure main()
+    write("&resize: ", &resize)
+end

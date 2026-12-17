@@ -1,0 +1,20 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-07/03:30-0400
+##+
+#
+# getrusage.icn, retrieve resource usage.
+#
+link fullimag, ximage
+
+procedure main()
+    every who := "self" | "thread" | "children" | "random" do {
+        write(who)
+        write(ximage(getrusage(who)))
+        write(fullimage(getrusage(who)))
+        write()
+    }
+end

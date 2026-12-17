@@ -1,0 +1,12 @@
+##-
+# Recovered from the archived Unicon Programming book;
+# the original header block was not archived.
+##+
+#
+# any.icn, demonstrate string scanning any() function
+#
+procedure main()
+    str := "ABCdef"
+    str ? any(&lcase) & write("Match lower case true")
+    str ? any(&ucase) & write("Match upper case true")
+end

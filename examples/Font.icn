@@ -1,0 +1,31 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-06/01:39-0400
+##+
+#
+# Font.icn, demonstrate Font setting and retrieval
+#
+procedure main()
+    w := open("Font", "g", "size=666,160",
+              "linestyle=solid", "canvas=hidden")
+    write(w, "Default font: " || Font(w))
+
+    # the Unicon portable fonts
+    every font := "sans" | "serif" | "mono" | "typewriter" do {
+        Font(w, font)
+        write(w, font || ": " || &letters || &digits)
+    }
+    write(w)
+    # Some specific GNU/Linux X11 fonts
+    every font := "courier" | "r14" | "rk16" do {
+        Font(w, font)
+        write(w, font || ": " || &letters || &digits)
+    }
+
+    WSync(w)
+    WriteImage(w, "../images/Font.png")
+    close(w)
+end

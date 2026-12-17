@@ -1,0 +1,20 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-08/06:28-0400
+##+
+#
+# icom.icn, bitwise one's complements of integer
+#
+link printf
+procedure main()
+    i := 7
+    write(printf("icom(%d) = %d", i, icom(i)))
+
+    # create a large integers
+    i := 2^66 + 7
+    write(printf("icom(%d) = %d", i, icom(i)))
+end
+

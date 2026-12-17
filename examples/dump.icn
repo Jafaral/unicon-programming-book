@@ -1,0 +1,24 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August, 2016
+# Modified: 2016-10-03/22:50-0400
+##+
+#
+# Display an end of run storage dump
+#
+procedure main()
+    write("Dump variables on exit")
+
+    a := 1
+    b := 1.0
+    c := &digits
+    d := "Unicon"
+    e := &letters || &digits
+    f := write
+    g := [1,2,3,4]
+
+    &dump := 1
+    stop("&dump is ", &dump)
+end

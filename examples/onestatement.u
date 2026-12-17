@@ -1,0 +1,30 @@
+version	U12.1.00
+uid	onestatement.u1-1572024248-0
+impl	local
+global	1
+	0,000005,onestatement,0
+
+proc onestatement
+	local	0,000000,u
+	con	0,002000,1,1
+	declend
+	filen	onestatement.icn
+	line	14
+	colm	11
+	synt	any
+	mark	L1
+	pnull
+	var	0
+	int	0
+	line	15
+	colm	7
+	synt	any
+	asgn
+	unmark
+lab L1
+	pnull
+	line	16
+	colm	2
+	synt	any
+	pfail
+	end

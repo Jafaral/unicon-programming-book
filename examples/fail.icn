@@ -1,0 +1,16 @@
+##-
+# Recovered from the archived Unicon Programming book;
+# the original header block was not archived.
+##+
+#
+# fail.icn, demonstrate the fail emphatic expression
+#
+procedure main()
+    # resumption will terminate after the hard fail expression
+    every i := subproc() do write(i)
+end
+
+procedure subproc()
+    # will only deliver 1 and 2
+    suspend j := 1 to 4 do if j = 2 then fail
+end

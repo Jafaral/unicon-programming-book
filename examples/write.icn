@@ -1,0 +1,14 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-16/00:42-0400
+##+
+#
+# write.icn, demonstrate write (adds newline)
+#
+procedure main()
+    write("first", &errout, "std err", &output, "back to std out")
+end
+

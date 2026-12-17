@@ -1,0 +1,13 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August, 2016
+# Modified: 2016-10-03/22:39-0400
+##+
+#
+# callout.icn, demonstrate callout function on GNU/Liux
+#
+procedure main()
+    callout("perror", "error message prefix")
+end

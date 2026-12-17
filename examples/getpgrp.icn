@@ -1,0 +1,13 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-07/00:50-0400
+##+
+#
+# getpgrp.icn, display the process group
+#
+procedure main()
+    write(getpgrp())
+end

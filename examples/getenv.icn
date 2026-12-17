@@ -1,0 +1,14 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September 2016
+# Modified: 2016-10-03/22:53-0400
+##+
+#
+# getenv.icn, demonstrate retrieving an environment variable
+#
+procedure main()
+    write(getenv("SHELL"))
+end
+

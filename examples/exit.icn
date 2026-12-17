@@ -1,0 +1,13 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September 2016
+# Modified: 2016-10-03/22:52-0400
+##+
+#
+# exit.icn, demonstrate shell exit status
+#
+procedure main()
+    exit(42)
+end

@@ -1,0 +1,24 @@
+##-
+# Recovered from the archived Unicon Programming book;
+# the original header block was not archived.
+##+
+#
+# table-db, a small database in a table
+#
+link xcodes
+
+procedure main()
+    db := table()
+    db["key"] := "valuable data"
+    db["alternate"] := ["more Unicon treasure", "in a list"]
+
+    dbf := open("table-db.dat", "w")
+    xencode(db, dbf)
+    close(dbf)
+
+    dbf := open("table-db.dat")
+    newdb := xdecode(dbf)
+    close(dbf)
+
+    write("newdb[\"key\"] is ", newdb["key"])
+end

@@ -1,0 +1,13 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-07/00:16-0400
+##+
+#
+# getgid.icn, display the current group identity
+#
+procedure main()
+    write(getgid())
+end

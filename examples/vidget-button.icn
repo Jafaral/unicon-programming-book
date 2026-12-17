@@ -1,0 +1,27 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August 2016
+# Modified: 2016-10-03/23:27-0400
+##+
+#
+# vidget-button.icn, button demo
+#
+link evmux
+link button
+link enqueue
+
+procedure main()
+    &window := open("vidget", "g", "size=70,45", "canvas=hidden")
+    b := button(&window, "Hello", hello, -3, 10, 10, 50, 25)
+    WriteImage("../images/vidget-button.png")
+    
+    Enqueue(&window, &lpress, 11, 14, "", 2)
+    Enqueue(&window, &lrelease, 11, 14, "", 3)
+    evhandle(&window)
+end
+
+procedure hello()
+    write("Hello, button")
+end

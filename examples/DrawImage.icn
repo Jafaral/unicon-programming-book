@@ -1,0 +1,23 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-12-25/22:21-0500
+##+
+#
+# DrawImage.icn, demonstrate drawing image strings
+#
+link cardbits
+procedure main()
+    &window := open("DrawImage", "g", "size=85,40", "canvas=hidden")
+
+    # image data is "width, palette, pixels"
+    img := cardbits()
+    DrawImage(0, 0, img)
+
+    # save image for the document
+    WSync()
+    WriteImage("../images/DrawImage.png")
+    close(&window)
+end

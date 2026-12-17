@@ -1,0 +1,21 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November 2016
+# Modified: 2016-11-26/06:17-0500
+##+
+#
+# PlayAudio.icn, play an audio file
+#
+procedure main()
+    channel := PlayAudio("/home/btiffin/unicon/tests/unicon/handclap.ogg")
+    write("Audio channel: ", channel)
+    delay(300)
+    StopAudio(channel)
+
+    channel := PlayAudio("/home/btiffin/unicon/tests/unicon/alert.wav")
+    write("Audio channel: ", channel)
+    delay(500)
+    StopAudio(channel)
+end

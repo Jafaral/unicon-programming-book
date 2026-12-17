@@ -1,0 +1,17 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September, 2016
+# Modified: 2016-10-03/22:39-0400
+##+
+#
+# center.icn, Demonstrate string centring.
+#
+procedure main()
+    s := " this is a test "
+    write(center(s, 64, "="))
+    write(center("center(s,8) of " || image(s) || " is " ||
+          image(center(s, 8)), 64))
+end
+

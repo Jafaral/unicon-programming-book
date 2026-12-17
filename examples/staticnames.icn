@@ -1,0 +1,17 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September 2016
+# Modified: 2016-10-08/18:13-0400
+##+
+#
+# staticames.icn, generate static variable names
+#
+global var, other
+procedure main(arglist)
+    static sv
+    lv := 1
+    var := 1
+    every write(staticnames(&main))
+end

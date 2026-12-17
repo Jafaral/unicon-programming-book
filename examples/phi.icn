@@ -1,0 +1,13 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August 2016
+# Modified: 2016-10-03/23:09-0400
+##+
+#
+# &phi, the constant representing the Golden ratio
+#
+procedure main()
+    write(&phi)
+end

@@ -1,0 +1,19 @@
+##-
+# Recovered from the archived Unicon Programming book;
+# the original header block was not archived.
+##+
+#
+# Bal.icn, demonstrate the SNOBOL style balanced parentheses pattern
+#
+procedure main()
+    pat := Len(2) || Bal() -> b || Rem() -> r
+    write(image(pat))
+
+    tests := ["a=(b*c)+d", "a=b*c+d", "a=()+d"]
+    every subject := !tests do {
+        write("Matching     : ", subject)
+        subject ?? pat
+        write("balanced part: ", b)
+        write("remainder    : ", r)
+    }
+end

@@ -1,0 +1,17 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September, 2016
+# Modified: 2016-10-03/22:37-0400
+##+
+#
+# Arbno.icn, demonstrate Arbno() SNOBOL pattern 
+#
+procedure main()
+    sub := "This is is is a test"
+    pat := "This" || Arbno(" is") -> inter || " a test"
+    sub ?? pat
+    write(inter)
+end
+

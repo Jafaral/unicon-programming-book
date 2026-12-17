@@ -1,0 +1,16 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November 2016
+# Modified: 2016-11-09/00:54-0500
+##+
+#
+# WinPlayMedia.icn, play media files with native Windows
+#
+#
+procedure main()
+    w := open("WinPlayMedia", "g")
+    WinPlayMedia(w, "alert.wav", "relax.mdi")
+    close(w)
+end

@@ -1,0 +1,20 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August 2016
+# Modified: 2016-10-03/23:20-0400
+##+
+#
+# &subject, string scanning subject
+#
+procedure main()
+    str := &letters
+    str ? {
+        write(&subject, " at ", &pos)
+        move(10)
+        write("now at ", &pos)
+        &subject := &dateline
+        write("now at ", &pos)
+    }    
+end

@@ -1,0 +1,26 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September, 2016
+# Modified: 2016-10-03/22:48-0400
+##+
+#
+# delete.icn, demonstrate delete from structure
+#
+link fullimag, ximage
+
+procedure main()
+    L := [1,2,"abc"]
+    write("delete element 3 from list")
+    write("Before: ", fullimage(L))
+    write("After : ", fullimage(delete(L, 3)))
+
+    T := table()
+    T["abc"] := "xyz"
+    T["xyz"] := "abc"
+    write("delete key abc from table")
+    write("Before: ", ximage(T))
+    write("After : ", ximage(delete(T, "abc")))
+end
+

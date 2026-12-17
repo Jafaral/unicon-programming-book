@@ -1,0 +1,19 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September 2016
+# Modified: 2016-10-03/22:53-0400
+##+
+#
+# function.icn, demontrate the function() list of built-ins generator
+#
+link wrap
+procedure main()
+    write("Functions built into ", &version)
+    write()
+    wrap()
+    every write(wrap(function() || ", ", 72))
+    write(wrap()[1:-2])
+end
+

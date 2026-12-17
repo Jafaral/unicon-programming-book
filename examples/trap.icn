@@ -1,0 +1,21 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-14/13:23-0400
+##+
+#
+# trap.icn, set signal handlers
+#
+procedure main()
+    p := trap("SIGINT", gotint)
+    write(image(p))
+    p := trap("SIGINT")
+    write(image(p))
+end
+
+procedure gotint(a)
+    write(image(a))
+    write("^C captured")
+end

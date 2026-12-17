@@ -1,0 +1,27 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November 2016
+# Modified: 2016-11-10/23:03-0500
+##+
+#
+# NewColor.icn, demonstrate creating colour map entries.
+#
+procedure main()
+    window := open("NewColor", "g", "size=110,24", "canvas=hidden")
+    # RGB values can be from 0 to 65535
+    if c := NewColor(window, "40000,50000,60000") then {
+        Fg(window, c)
+        write(window, Fg(window))
+    }
+    else {
+        Fg(window, "black")
+        write(window, "no mutable colours")
+    }
+
+    WSync(window)
+    WriteImage(window, "../images/NewColor.png")
+    FreeColor(\c)
+    close(window)
+end

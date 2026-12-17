@@ -1,0 +1,19 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-13/12:33-0400
+##+
+#
+# seek.icn, seek to position within file, database set
+#
+procedure main()
+    fn := "newfile.txt"
+    f := open(fn, "r")
+    # skip to position 4, "newfile line 1" to "file line 1"
+    seek(f, 4)
+    write(read(f))
+    close(f)
+end
+

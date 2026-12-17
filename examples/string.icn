@@ -1,0 +1,18 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-13/23:50-0400
+##+
+#
+# string.icn, demonstrate convert to string
+#
+procedure main()
+    write(image(string(123)))
+    write(image(string(123.123)))
+    write(image(string('abbracadabra')))
+    # this last one fails, no write occurs
+    write(image(string([1,2,3])))
+end
+

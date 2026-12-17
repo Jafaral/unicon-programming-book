@@ -1,0 +1,78 @@
+##-
+# Recovered from the archived Unicon Programming book;
+# the original header block was not archived.
+##+
+#
+# odbc.icn, ODBC trial
+#
+link ximage
+
+procedure main()
+    # mode 'o' open, ODBC SQL
+    db := open("unicon", "o", "", "") | stop("no odbc for \"unicon\"")
+
+    # Display some ODBC driver information
+    write("dbproduct:")     
+    write(ximage(dbproduct(db)))
+
+    write("\ndbdriver:")     
+    write(ximage(dbdriver(db)))
+
+    write("\ndblimits:")     
+    write(ximage(dblimits(db)))
+
+    # create a sample table
+    sql(db, "drop table if exists contacts")
+    sql(db, "create table contacts (id integer primary key, name, phone)")
+
+    # insert some records, with and without transaction control
+    sql(db, "insert into contacts (name, phone) _
+             values ('brian', '613-555-1212')")
+
+    sql(db, "BEGIN; insert into contacts (name, phone) _
+             values ('jafar', '615-555-1213'); _
+             COMMIT")
+
+    sql(db, "insert into contacts (name, phone) _
+             values ('brian', '615-555-1214')")
+
+    sql(db, "BEGIN; insert into contacts (name, phone) _
+             values ('clint', '615-555-1215'); _
+             COMMIT")
+
+    sql(db, "insert into contacts (name, phone) _
+             values ('nico', '615-555-1216')")
+
+    # display ODBC view of table schema
+    write("\ndbtables:")     
+    every write(ximage(dbtables(db)))
+
+    tables := dbtables(db)
+    write("\ndbcolumns.", tables[1].name, ":")     
+    every write(ximage(dbcolumns(db, tables[1].name)))
+
+    # query a few phone numbers
+    write("\nPhone numbers for brian:")
+    sql(db, "select id, phone from contacts where name='brian'")
+    while rec := fetch(db) do write(rec.id, ": ", rec.phone)
+
+    write("\nPhone numbers for jafar:")
+    sql(db, "select id, phone from contacts where name='jafar'")
+    while rec := fetch(db) do write(rec.id, ": ", rec.phone)
+
+    # query with an intrinsic function
+    write("\nRecord count:")
+    sql(db, "select count(*) from contacts")
+    rec := fetch(db)
+    write(ximage(rec))
+    write(rec["count(*)"])
+
+    # query with an intrinsic function given alias
+    writes("\nRecord count (as counter): ")
+    sql(db, "select count(*) as counter from contacts")
+    rec := fetch(db)
+    write(rec.counter)
+
+    # close off the resource
+    close(db)
+end

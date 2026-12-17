@@ -1,0 +1,18 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: December, 2016
+# Modified: 2016-12-17/11:07-0500
+##+
+#
+# mainstatement.icn, link to a single statement procedure
+#
+# tectonics:
+#     unicon -c onestatement.icn
+#     unicon mainstatement.icn
+#
+link onestatement
+procedure main()
+    mainstatement()
+end

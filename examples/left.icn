@@ -1,0 +1,18 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-08/13:54-0400
+##+
+#
+# left.icn, fill out a string to length, truncate or pad fill on right
+#
+procedure main()
+    s := "abcdefghij"
+    write(":", left(s, 5), ":")
+    write(":", left(s, 10), ":")
+    write(":", left(s, 20), ":")
+    write(":", left(s, 20, "filler"), ":")
+end
+

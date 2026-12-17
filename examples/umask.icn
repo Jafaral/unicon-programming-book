@@ -1,0 +1,14 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-14/13:57-0400
+##+
+#
+# umask.icn, set default file permission mask
+#
+procedure main()
+    write(umask(0))
+end
+

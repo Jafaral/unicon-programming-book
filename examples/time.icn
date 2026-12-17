@@ -1,0 +1,13 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August 2016
+# Modified: 2016-10-03/23:22-0400
+##+
+#
+# &time sample
+#
+procedure main()
+    write("&time: ", &time)
+end

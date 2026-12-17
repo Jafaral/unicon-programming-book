@@ -1,0 +1,18 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November 2016
+# Modified: 2016-11-09/01:29-0500
+##+
+#
+# WinOpenDialog.icn, open a native Windows file open dialog box.
+#
+#
+procedure main()
+    w := open("WinOpenDialog", "g")
+    fn := WinSaveDiaglog(w, "Open", "SomeData.dat", 24,
+                            "Dat files(*.dat)|*.dat|All (*.*)|*.*|", 1
+                            "../data")
+    close(w)
+end

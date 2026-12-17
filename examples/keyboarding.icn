@@ -1,0 +1,14 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November, 2016
+# Modified: 2016-11-28/14:55-0500
+##+
+#
+# keyboarding.icn, demonstrate keyboard functions
+#
+procedure main()
+    if kbhit() then write(ch := getch())
+    write("keyscan: ", image(ch)) 
+end

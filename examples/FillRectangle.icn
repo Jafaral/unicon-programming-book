@@ -1,0 +1,21 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November 2016
+# Modified: 2016-11-10/21:40-0500
+##+
+#
+# FillRectangle.icn, demonstrate drawing filled rectangles
+#
+procedure main()
+    &window := open("FillRectangle", "g", "size=45,40", "canvas=hidden")
+
+    Fg("vivid orange")
+    FillRectangle(10,10, 20, 10)
+
+    # save image for the document
+    WSync()
+    WriteImage("../images/FillRectangle.png")
+    close(&window)
+end

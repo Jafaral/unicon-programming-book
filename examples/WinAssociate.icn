@@ -1,0 +1,15 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-27/12:09-0400
+##+
+#
+# WinAssociate.icn, return the application name associated with extension
+# Requires Unicon for Windows
+#
+procedure main()
+    write(WinAssociate("test"))
+end
+

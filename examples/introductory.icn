@@ -1,0 +1,13 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August 2016
+# Modified: 2016-10-03/22:56-0400
+##+
+#
+# Introductory Unicon
+#
+procedure main()
+    write("Hello, world")
+end

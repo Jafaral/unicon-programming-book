@@ -1,0 +1,22 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-09/18:28-0400
+##+
+#
+# membernames.icn, demonstrate class/object membernames
+#
+link fullimag
+
+class sample(a,b,c,d)
+end
+
+procedure main()
+    # this initial write fails if sample is never instantiated
+    write(fullimage(membernames("sample")))
+
+    c := sample(1,2,3,4)
+    write(fullimage(membernames(c)))
+end

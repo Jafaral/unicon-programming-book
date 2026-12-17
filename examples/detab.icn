@@ -1,0 +1,16 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September, 2016
+# Modified: 2016-10-03/22:48-0400
+##+
+#
+# detab.icn, demonstrate tabs to spaces
+#
+procedure main()
+    write("detab with stops at 4, 8, 12")
+    s := "\t\t\tThree tabs in\n\t\tTwo tabs in\n\tOne tab in\nNo tabs"
+    write(detab(s, 4,8,12))
+end
+

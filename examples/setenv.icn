@@ -1,0 +1,17 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September 2016
+# Modified: 2016-10-13/16:06-0400
+##+
+#
+# setenv.icn, demonstrate setting an environment variable
+#
+procedure main()
+    # note that children cannot set parent environment strings
+    # processes inherit from parents, but can't effect parent space
+    if setenv("UNICONTEST", "env value") then
+        write(getenv("UNICONTEST"))
+end
+

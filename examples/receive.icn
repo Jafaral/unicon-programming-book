@@ -1,0 +1,23 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-12/18:24-0400
+##+
+#
+# receive.icn, read a datagran from a UDP network
+#
+link ximage
+procedure main()
+    f := open(":1025", "nua")
+    #while r := receive(f) do {
+    #    write(ximage(r))
+        # Process the request in r.msg
+        # ...
+        #    send(r.addr, reply)
+    #    break
+    #}
+    write(ximage(f))
+    close(f)
+end

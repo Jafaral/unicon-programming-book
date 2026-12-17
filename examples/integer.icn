@@ -1,0 +1,15 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-08/07:01-0400
+##+
+#
+# integer.icn, convert to integer
+#
+procedure main()
+    every x := 123 | "123" | "abc" | 123.123 do
+        write("integer(", image(x), ") is ", integer(x) | "not converted")
+end
+

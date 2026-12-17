@@ -1,0 +1,15 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-12/02:38-0400
+##+
+#
+# pop.icn, demonstrate pop from stack
+#
+procedure main()
+    L := [42, 43, 44]
+    write(*L, " ", pop(L), " ", *L)
+end
+

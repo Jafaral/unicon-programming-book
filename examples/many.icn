@@ -1,0 +1,16 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-08/18:48-0400
+##+
+#
+# many.icn, string scanning function scans for matches of many characters
+#
+procedure main()
+    cs := &lcase
+    s := "this is abcde of fghijklmnop"
+    s ? write(many(cs))
+end
+

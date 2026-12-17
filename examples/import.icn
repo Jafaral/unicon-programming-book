@@ -1,0 +1,15 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September 2016
+# Modified: 2016-10-03/22:55-0400
+##+
+#
+# import.icn, demonstrate a package import
+#
+import example
+
+procedure main()
+    example()
+end

@@ -1,0 +1,20 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-28/11:23-0400
+##+
+#
+# eventsource.icn, demonstrate Execution Monitoring eventsource
+# needs 1to4.icn as the monitoring target
+#
+link evinit
+
+procedure main()
+    EvInit("1to4")
+    EvGet()
+    write(image(&eventsource))
+    while EvGet()
+end
+

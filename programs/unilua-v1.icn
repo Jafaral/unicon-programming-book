@@ -1,0 +1,22 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November 2016
+# Modified: 2016-11-14/14:21-0500
+##+
+#
+# unilua-v1.icn, Initial trial of Lua integration
+#
+# tectonics:
+#    gcc -o unilua-v1.so -shared -fpic unilua-v1.c \
+#        -I/usr/include/lua5.3 -llua5.3
+#
+procedure main()
+    unilua := loadfunc("./unilua-v1.so", "unilua")
+
+    code := "print(\"Hello, world\")"
+    result := unilua(code)
+    write("Unicon: ", result)
+end
+

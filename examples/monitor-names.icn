@@ -1,0 +1,18 @@
+##-
+# Recovered from the archived Unicon Programming book;
+# the original header block was not archived.
+##+
+#
+# if you can't do this much monitoring, the monitoring facilities do not work
+#
+link evinit, evnames
+
+procedure main()
+  if not (&features == "dynamic loading") then runerr(121)
+  if not (&features == "event monitoring") then runerr(121)
+  EvInit("1to4")
+  while e := EvGet() do {
+      write(right(ord(&eventcode), 3), ": ", right(image(&eventvalue), 16),
+            ": ", evnames(e))
+  }
+end

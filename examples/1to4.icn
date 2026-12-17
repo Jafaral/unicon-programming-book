@@ -1,0 +1,10 @@
+##-
+# Recovered from the archived Unicon Programming book;
+# the original header block was not archived.
+##+
+#
+# program counts to 4 for use by monitoring test
+#
+procedure main()
+    every write("\n" || (1 to 4))
+end

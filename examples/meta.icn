@@ -1,0 +1,30 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September 2016
+# Modified: 2016-10-27/10:05-0400
+##+
+#
+# meta.icn, demonstrate the &meta key status keyword
+#
+link enqueue, evmux
+procedure main()
+    window := open("meta", "g", "size=20,20", "canvas=hidden")
+    # Enqueue an event with the "m" modifier, setting the meta key state
+    Enqueue(window, &lpress, 11, 14, "m", 2)
+    Enqueue(window, &lrelease, 11, 14, "", 2)
+    w := Active()
+    write(image(w))
+
+    e := Event(w, 1)
+    write("event at mouse position (", &x, ",", &y, ")")
+    write("&meta: ", image(&meta))
+
+    e := Event(w, 1)
+    write("event at mouse position (", &x, ",", &y, ")")
+    write("&meta: ", image(&meta))
+
+    close(window)
+end
+

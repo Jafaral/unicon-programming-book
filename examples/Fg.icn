@@ -1,0 +1,39 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September 2016
+# Modified: 2016-10-03/22:52-0400
+##+
+#
+# Fg.icn, demonstrate foreground colour settings
+#
+procedure main()
+    window := open("Fg example", "g", "size=110,75", "canvas=hidden")
+    write(window, Fg(window))
+
+    Fg(window, "vivid orange")
+    write(window, Fg(window))
+
+    Fg(window, "10000,20000,30000")
+    write(window, Fg(window))
+
+    Bg(window, "black")
+    Fg(window, "transparent green")
+    write(window, Fg(window))
+    Bg(window, "white")
+
+    if c := NewColor(window, "40000,50000,60000") then {
+        Fg(window, c)
+        write(window, Fg(window))
+    }
+    else {
+        Fg(window, "black")
+        write(window, "no mutable colours")
+    }
+
+    WSync(window)
+    WriteImage(window, "../images/Fg.png")
+    FreeColor(\c)
+    close(window)
+end

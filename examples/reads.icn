@@ -1,0 +1,18 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-12/04:48-0400
+##+
+#
+# reads.icn, read a given number of bytes, untranslated.
+#
+procedure main()
+    f := open(&file, "r") | stop("cannot open ", &file, " for read")
+    s := reads(f, -1)
+    write(&file, " ", *s)
+    p := find("procedure main", s)
+    writes(s[p:0])
+    close(f)
+end

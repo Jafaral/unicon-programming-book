@@ -1,0 +1,20 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-08/13:17-0400
+##+
+#
+# getch.icn, wait for a keystroke
+#
+procedure main()
+    writes("read: ")
+    line := read()
+    write(line)
+    writes("getch: ")
+    ch := getch()
+    write()
+    write("line from &input: ", line)
+    write("character from getch(): ", image(ch))
+end

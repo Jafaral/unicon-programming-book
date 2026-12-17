@@ -1,0 +1,18 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November 2016
+# Modified: 2016-11-25/17:29-0500
+##+
+#
+# raise.icn, raise a window to the top of the window stack
+#
+procedure main()
+    raise := open("raise", "g", "size=150,50", "canvas=hidden")
+    w := open("main", "g", "size=200,100", "canvas=hidden")
+    Raise(raise)
+    WSync(w, raise)
+    close(raise, w)
+end
+

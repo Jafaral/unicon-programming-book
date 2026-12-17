@@ -1,0 +1,19 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August 2016
+# Modified: 2016-10-03/23:17-0400
+##+
+#
+# &regions, current static, string and block memory sizes
+#
+procedure main()
+    region := [] ; every put(region, &regions)
+
+    write("Regions ", *region)
+    write("---------")
+    write("Static : ", region[1])
+    write("String : ", region[2])
+    write("Block  : ", region[3])
+end

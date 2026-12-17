@@ -1,0 +1,15 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-14/00:43-0400
+##+
+#
+# syswrite.icn, demonstrate low level write
+#
+procedure main()
+    r := syswrite(&output, "testing ")
+    write(r)
+end
+

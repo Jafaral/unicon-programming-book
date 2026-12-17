@@ -1,0 +1,13 @@
+##-
+# Recovered from the archived Unicon Programming book;
+# the original header block was not archived.
+##+
+#
+# Tab.icn, SNOBOL pattern return characters, current to position 
+#
+procedure main()
+    # match characters from current (1) to new cursor, set at 4.
+    # returns characters from position 1,2,3 with cursor now at 4.
+    "string" ?? Tab(4) => result || .> curs
+    write(image(result), " ", curs)
+end

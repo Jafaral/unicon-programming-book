@@ -1,0 +1,13 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August 2016
+# Modified: 2016-10-03/23:16-0400
+##+
+#
+# &progname, Current program name
+#
+procedure main()
+    write(&progname)
+end

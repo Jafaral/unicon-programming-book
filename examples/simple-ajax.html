@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!--
+ Author: Brian Tiffin, Damon Hermann
+ Dedicated to the public domain
+
+ Date: November 2016
+ Modified: 2016-11-21/15:43-0500
+
++-->
+<!-- simple-ajax.html, Unicon AJAX example -->
+<html>
+<head>
+<title>Simple AJAX Example with Unicon</title>
+<script language="Javascript">
+function xmlhttpPost(strURL) {
+    var xmlHttpReq = false;
+    var self = this;
+    // Mozilla/Safari
+    if (window.XMLHttpRequest) {
+        self.xmlHttpReq = new XMLHttpRequest();
+    }
+    // IE
+    else if (window.ActiveXObject) {
+        self.xmlHttpReq = new ActiveXObject("Microsoft.XMLHTTP");
+    }
+    self.xmlHttpReq.open('POST', strURL, true);
+    self.xmlHttpReq.setRequestHeader('Content-Type',
+        'application/x-www-form-urlencoded');
+    self.xmlHttpReq.onreadystatechange = function() {
+        if (self.xmlHttpReq.readyState == 4) {
+            updatepage(self.xmlHttpReq.responseText);
+        }
+    }
+    self.xmlHttpReq.send(getquerystring());
+}
+
+<!-- pass the form query -->
+function getquerystring() {
+    var form     = document.forms['form1'];
+    var word = form.word.value;
+    var name = form.name.value;
+    var age = form.age.value;
+    qstr = 'word=' + escape(word) + '&name=' + escape(name) +
+           '&age=' + escape(age);
+    return qstr;
+}
+
+<!-- change the result DOM div -->
+function updatepage(str){
+    document.getElementById("result").innerHTML = str;
+}
+</script>
+</head>
+<body>
+An asynchronous Javascript to Unicon example.<br>
+Pressing <b>Go</b> will cause an AJAX call to the server,
+and CGI results will appear below
+<form name="form1">
+  <p>Name: <input name="name" type="text" size="25"></p>
+  <p> Age: <input name="age" type="text" size="2"></p>
+  <p>word: <input name="word" type="text">
+  <input value="Go" type="button" 
+      onclick='javascript:xmlhttpPost("/cgi-bin/simple.cgi")'></p>
+  <div id="result"></div>
+</form>
+</body>
+</html>

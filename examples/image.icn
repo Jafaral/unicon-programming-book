@@ -1,0 +1,22 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: October 2016
+# Modified: 2016-10-08/06:16-0400
+##+
+#
+# image.icn, demonstrate string image function
+#
+link ximage, fullimag
+procedure main()
+    s := "abc"
+    cs := 'cba'
+    L := [1,2,3]
+
+    write("s is ", s, " image is ", image(s))
+    write("cs is ", cs, " image is ", image(cs))
+    write("list L image is ", image(L))
+    write("fullimage(L) is ", fullimage(L))
+    write("ximage(L) is ", ximage(L))
+end

@@ -1,0 +1,16 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September, 2016
+# Modified: 2016-10-03/22:39-0400
+##+
+#
+# chdir.icn, change and return current working directory
+#
+procedure main()
+    write(chdir())
+    chdir("..")
+    write(chdir())
+end
+

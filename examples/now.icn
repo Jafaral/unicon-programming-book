@@ -1,0 +1,15 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August 2016
+# Modified: 2016-10-03/23:02-0400
+##+
+#
+# &now sample
+#
+procedure main()
+    write("&now     :", &now)
+    delay(1000)
+    write("and &now :", &now, ", 1000 milliseconds(ish) later")
+end

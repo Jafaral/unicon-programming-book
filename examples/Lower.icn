@@ -1,0 +1,18 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: November 2016
+# Modified: 2016-11-25/16:49-0500
+##+
+#
+# Lower.icn, lower a window to the bottom of the window stack
+#
+procedure main()
+    w := open("main", "g", "size=150,50", "canvas=hidden")
+    lower := open("Lower", "g", "size=200,100", "canvas=hidden")
+    Lower(lower)
+    WSync(w, lower)
+    close(lower, w)
+end
+

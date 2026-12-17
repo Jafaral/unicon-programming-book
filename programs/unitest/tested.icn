@@ -1,0 +1,66 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: September 2016
+# Modified: 2016-10-06/15:05-0400
+##+
+#
+# tested.icn, Unit testing, in source
+#
+
+$ifndef UNITEST
+#
+# unit testing example
+#
+procedure main()
+    write("Compile with -DUNITEST for the demonstration")
+end
+
+$else
+link unitest
+#
+# unit test trial
+#
+procedure main()
+    speaktest := 0
+    xmlout := 1
+    looplimit := 100
+    suite := testsuite("unitest", speaktest, looplimit, xmlout)
+
+    test(suite, "1 + 2")
+    test(suite, "xyzzy ::=+ 1")
+    test(suite, "delay(1000)")
+    test(suite, "return 1 + 2",, 3)
+    test(suite, "return 1 + 2",, 0)
+    test(suite, "return write(1 + 2)",, 3, "3\n")
+    test(suite, internal, [21], 42)
+
+    testreport(suite)
+
+    speaktest := 1
+    # set up for loop limit break testing
+    looplimit := 3
+    suite := testsuite("unitest generators", speaktest, looplimit, xmlout)
+
+    tests(suite, "suspend 1 to 3",, [1,2,3])
+    tests(suite, "syntaxerror 1 to 3",, [1,2,3])
+    tests(suite, "suspend seq()\\4",, [1,2,3,4])
+    tests(suite, generator, [1,3], [1,2,3])
+    tests(suite, generator, [1,2], [1,2,3])
+
+    testreport(suite)
+end
+$endif
+
+#
+# some internal procedure tests
+# todo: need some way of handling the arguments
+#
+procedure internal(v)
+    return v * 2
+end
+
+procedure generator(low, high)
+    suspend low to high
+end

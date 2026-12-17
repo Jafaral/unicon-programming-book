@@ -1,0 +1,14 @@
+##-
+# Author: Brian Tiffin
+# Dedicated to the public domain
+#
+# Date: August 2016
+# Modified: 2016-10-03/22:55-0400
+##+
+#
+# &input, the standard input stream
+#
+procedure main()
+    write(type(&input))
+    write(image(&input))
+end
