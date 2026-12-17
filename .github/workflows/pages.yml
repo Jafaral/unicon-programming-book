@@ -1,0 +1,71 @@
+# Build the book with uscribe from Unicon's dev packages (master
+# snapshots) and publish it to GitHub Pages.
+# Settings -> Pages -> Source: GitHub Actions.
+
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout the book
+        uses: actions/checkout@v6
+        with:
+          path: book
+
+      - name: Checkout Unicon's icall.h
+        uses: actions/checkout@v6
+        with:
+          repository: uniconproject/unicon
+          path: unicon
+          sparse-checkout: uni/icall
+
+      - name: Install Unicon and TeX
+        run: |
+          . /etc/os-release
+          printf 'Types: deb\nURIs: https://uniconproject.github.io/unicon/pkgs/deb\nSuites: %s\nComponents: dev\nTrusted: yes\n' "$VERSION_CODENAME" \
+            | sudo tee /etc/apt/sources.list.d/unicon-dev.sources
+          sudo apt-get update
+          sudo apt-get install -y unicon xvfb time \
+            texlive-latex-recommended texlive-latex-extra \
+            texlive-fonts-recommended
+
+      - name: Build the book
+        run: |
+          xvfb-run -a make -C book html pdf UNICON_SRC=../unicon
+          test -f book/build/html/index.html
+          test -f book/build/html/UniconProgramming.pdf
+
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: book/build/html
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
